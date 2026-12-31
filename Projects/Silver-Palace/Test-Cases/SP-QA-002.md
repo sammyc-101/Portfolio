@@ -63,6 +63,8 @@ Verify that the main menu displays correctly after launching Silver Palace and t
 
 **Status:**
 
+Pass – Gameplay loaded successfully.
+
 **Performance Assessment:**
 
 Menu interaction and navigation responded successfully during testing.
@@ -81,6 +83,8 @@ Pending screenshot or screen recording.
 
 | Test ID | Test Name | Observed Result | Status |
 |---|---|---|---|
-| SP-QA-002 |  |  |
+| SP-QA-002 | Main Menu Display and Navigation | Menu expanded and opened successfully using keyboard and mouse. Hover highlights, menu visibility, positioning, and readability functioned as expected. Loading-stage timing differed from the previous test; exact durations not recorded. | Pass |
 
 ## Tester Notes
+
+N/A
